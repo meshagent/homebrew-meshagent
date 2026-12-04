@@ -2,21 +2,21 @@ class Meshagent < Formula
   desc "meshagent CLI"
   homepage "https://www.meshagent.com"
   license "Apache-2.0"
-  version "0.59.7"  # keep in sync with your artifact
+  version "0.59.8"  # keep in sync with your artifact
   preserve_rpath
 
   on_macos do
-    url "https://storage.googleapis.com/meshagent-cli-builds/0.59.7/meshagent-0.59.7-macos.tar.gz"
-    sha256 "f57cfab5ab045a6a57e698d537ad19e4b4394d8d65cec66128d431406ac51e36"
+    url "https://storage.googleapis.com/meshagent-cli-builds/0.59.8/meshagent-0.59.8-macos.tar.gz"
+    sha256 "bfc28e16b56c586fed11f149fb3a668c661fa07235dd4ca7332cd1613e0f121a"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://storage.googleapis.com/meshagent-cli-builds/0.59.7/meshagent-0.59.7-linux-arm64.tar.gz"
-      sha256 "06259d9bfa7e55e6fecec648f748d8f946e783e34826da32ec7f4d318ed176e9"
+      url "https://storage.googleapis.com/meshagent-cli-builds/0.59.8/meshagent-0.59.8-linux-arm64.tar.gz"
+      sha256 "bd2148369588e9cf6c0707d13e79046ddb741ba4c71dbf18ed94764393b99638"
     else
-      url "https://storage.googleapis.com/meshagent-cli-builds/0.59.7/meshagent-0.59.7-linux-x86_64.tar.gz"
-      sha256 "1514fa40cc91db2f68be3f1f01787553f4836e573a6273b1dd300ea5f7c5b8fc"
+      url "https://storage.googleapis.com/meshagent-cli-builds/0.59.8/meshagent-0.59.8-linux-x86_64.tar.gz"
+      sha256 "42b359d5a9a23707dced289014e89b8afa1ac30958a3a7f12284956ecb534aa1"
     end
   end
 
