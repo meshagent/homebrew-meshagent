@@ -1,28 +1,28 @@
 class EnterpriseCodex < Formula
   desc "MeshAgent enterprise distribution of OpenAI Codex"
   homepage "https://www.meshagent.com"
-  version "0.60.3-meshagent.0.160.0"
+  version "0.60.4-meshagent.0.160.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.3/enterprise-codex-0.60.3-meshagent.0.160.0-macos-arm64.tar.gz"
-      sha256 "88717d9eaa344abf42d7d2a62856abcfbe574b22051f9bd69eef19c9185e150c"
+      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.4/enterprise-codex-0.60.4-meshagent.0.160.0-macos-arm64.tar.gz"
+      sha256 "ceadce277a82068d5fb2bdead84cd75cf25ddaf7d9c0bb375aadc9d4a01d52b4"
     end
     on_intel do
-      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.3/enterprise-codex-0.60.3-meshagent.0.160.0-macos-x86_64.tar.gz"
-      sha256 "40c1a8981a972a01a2db408146c451238e07bbedbd66c6f41c6c333d1d115f17"
+      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.4/enterprise-codex-0.60.4-meshagent.0.160.0-macos-x86_64.tar.gz"
+      sha256 "d72985bc5c032c9e57764ca72b80a4b175ecd10a790efd8710e6ed7c8b8856c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.3/enterprise-codex-0.60.3-meshagent.0.160.0-linux-arm64.tar.gz"
-      sha256 "a12434b7e2e3ce0927e3a96e42a24ce02890ac955c28fae652ebbdedb27101b3"
+      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.4/enterprise-codex-0.60.4-meshagent.0.160.0-linux-arm64.tar.gz"
+      sha256 "9de0918003582cd4e5229f90f0a0738efbc30fd0c963942d88e31f54bfab7b4c"
     end
     on_intel do
-      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.3/enterprise-codex-0.60.3-meshagent.0.160.0-linux-x86_64.tar.gz"
-      sha256 "58afa358a1d015c8cc3b3c4ba0ed6743384171700b87f1fedc3f5e8d7332ab0b"
+      url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.60.4/enterprise-codex-0.60.4-meshagent.0.160.0-linux-x86_64.tar.gz"
+      sha256 "671dc82730d226555214dcb061ba45787029480aedd3c386d13cf2cabda35746"
     end
   end
 
