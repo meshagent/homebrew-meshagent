@@ -7,22 +7,22 @@ class EnterpriseCodex < Formula
   on_macos do
     on_arm do
       url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.62.0/enterprise-codex-0.62.0-meshagent.0.175.0-macos-arm64.tar.gz"
-      sha256 "11741e5a74dd19a20e10ae525f0c5129421eaf5fa94bb9632eaca3a9567c60f5"
+      sha256 "13bea2bf0b545e2c3f9d203c4864a7bb4b811ddd70df6367d2a124720da0fc9c"
     end
     on_intel do
       url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.62.0/enterprise-codex-0.62.0-meshagent.0.175.0-macos-x86_64.tar.gz"
-      sha256 "510158f1d67f80fec0a769a51dd746ab7ac76f52eb147f0ef9f2799152dcc2c0"
+      sha256 "bf912386cedc39dc94bd79e02a6d7c3a70114ab7f759fae1fec6464f8b9d8f47"
     end
   end
 
   on_linux do
     on_arm do
       url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.62.0/enterprise-codex-0.62.0-meshagent.0.175.0-linux-arm64.tar.gz"
-      sha256 "38a6da7f056ed21c242b602e559426544c32aa64b3e2895ed8c1245d3b994b26"
+      sha256 "d27f5cf976c4ca5269afe0717615b4d9aa94807b13c89dcce9fbd35fe12fd444"
     end
     on_intel do
       url "https://storage.googleapis.com/meshagent-enterprise-codex-builds/0.62.0/enterprise-codex-0.62.0-meshagent.0.175.0-linux-x86_64.tar.gz"
-      sha256 "fd89bff85d8ce6d8fd78663db81d1fa3dbeb270cc2814c6e086e230267f74afe"
+      sha256 "ce77e03cb03e39abd2e23b74c92537d8b349136e7607dd83eb2c6c82ff3ceefe"
     end
   end
 
