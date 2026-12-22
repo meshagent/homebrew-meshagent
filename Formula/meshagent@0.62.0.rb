@@ -7,16 +7,16 @@ class MeshagentAT0620 < Formula
 
   on_macos do
     url "https://storage.googleapis.com/meshagent-cli-builds/0.62.0/meshagent-0.62.0-macos.tar.gz"
-    sha256 "366903fbe3794052ec88c8a51a420b93ae7182ece42d4a1e5b24aae7a31cf0b2"
+    sha256 "1a5586e8f64f706ea0482bd85e043f112035b74b72c820c2fee4ac31bbca2958"
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://storage.googleapis.com/meshagent-cli-builds/0.62.0/meshagent-0.62.0-linux-arm64.tar.gz"
-      sha256 "0819ce738e96807ed1cbb81bdf3d51b12cc2dcc1a2d497949ddd4112c18aa07d"
+      sha256 "77ba10fb24adc1650f64f8a61c3e96c2f09d5e4001263f334844ee4a2296c29a"
     else
       url "https://storage.googleapis.com/meshagent-cli-builds/0.62.0/meshagent-0.62.0-linux-x86_64.tar.gz"
-      sha256 "b28e18aff69f7a67b0ef682a6e2cf3e93bdde322eb11dd84e7230bde82d26a2d"
+      sha256 "74d7e997911ef2e15ca5bb8eae852f04d98900c45f99f2848d800590fa6b793b"
     end
   end
 
